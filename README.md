@@ -7,10 +7,11 @@ Binek, SUV, Hibrit ve Tam Elektrikli araçların bir arada hizmet aldığı otop
 ## 📸 Uygulama Ekran Görüntüleri
 
 ### 1. Personel Girişi ve Dinamik Tarife Yönetimi
-![Giriş ve Tarife Ekranı](pictures/Kullanici_Giriş_Formu.png)
+<img width="791" height="451" alt="Kullanıcı Girişi Formu" src="https://github.com/user-attachments/assets/b37f9081-45bc-4144-a1cb-7577df0cfd74" />
+(pictures/Kullanici_Giriş_Formu.png)
 
 ### 2. Araç Girişi, Canlı Soket Haritası ve Ücret Hesaplama
-![Araç Girişi ve Soket Takibi](pictures/Arac_Kaydi_ve_Ucret_Hesaplama_Formu.png)
+(pictures/Arac_Kaydi_ve_Ucret_Hesaplama_Formu.png)
 
 ### 3. Araç Çıkışı ve İşlem Kayıtları
 ![Araç Çıkışı ve Kayıtlar](pictures/Arac_Cikisi_Formu.png)
