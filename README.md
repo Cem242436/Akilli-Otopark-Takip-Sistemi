@@ -3,6 +3,9 @@
 Binek, SUV, Hibrit ve Tam Elektrikli araçların bir arada hizmet aldığı otopark ve şarj istasyonlarının tek merkezden yönetilmesini sağlayan **C# Windows Forms** ve **MySQL** tabanlı masaüstü otomasyon sistemidir.
 
 ---
+## !!Uygulamanın Düzgün Çalışması İçin Veritabanı Gerekmektedir ve Kaynak Kodlardan Veritabanı Bağlantısı Kısımlarını Kendi MYSQL Server Bilgilerinizle Değiştirmeniz Gerekmektedir!!
+
+
 
 ## 📸 Uygulama Ekran Görüntüleri
 
