@@ -1,4 +1,4 @@
-# 🚗⚡ Akıllı Otopark ve Elektrikli Araç Şarj Otomasyonu
+# 🚗⚡ Akıllı Otopark Takip Sistemi
 
 Binek, SUV, Hibrit ve Tam Elektrikli araçların bir arada hizmet aldığı otopark ve şarj istasyonlarının tek merkezden yönetilmesini sağlayan **C# Windows Forms** ve **MySQL** tabanlı masaüstü otomasyon sistemidir.
 
