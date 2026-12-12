@@ -117,7 +117,9 @@ namespace Akıllı_Otopark
                 SarjTipiGrb.Enabled = true;
                 ParkYeriCMB.Enabled = true;
                 if (ParkYeriCMB.Items.Count > 0)
+                {
                     ParkYeriCMB.SelectedIndex = 0;
+                }
             }
         }
 

@@ -128,7 +128,7 @@
             this.KayitSilBtn.BackColor = System.Drawing.Color.IndianRed;
             this.KayitSilBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.KayitSilBtn.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.KayitSilBtn.Location = new System.Drawing.Point(1185, 64);
+            this.KayitSilBtn.Location = new System.Drawing.Point(1168, 63);
             this.KayitSilBtn.Name = "KayitSilBtn";
             this.KayitSilBtn.Size = new System.Drawing.Size(286, 113);
             this.KayitSilBtn.TabIndex = 5;

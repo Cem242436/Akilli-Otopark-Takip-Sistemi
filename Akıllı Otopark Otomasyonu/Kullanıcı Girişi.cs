@@ -46,9 +46,14 @@ namespace Akıllı_Otopark
         private void SifreGösterCB_CheckedChanged(object sender, EventArgs e)
         {
             if (SifreGösterCB.Checked)
+            {
                 SifreTB.UseSystemPasswordChar = false;
+            }
             else
+            {
                 SifreTB.UseSystemPasswordChar = true;
+            }
+                
         }
 
         private void SifreUntmLLB_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
