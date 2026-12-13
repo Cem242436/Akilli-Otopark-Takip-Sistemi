@@ -130,7 +130,9 @@
             // 
             this.ParkYeriCMB.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left)));
+            this.ParkYeriCMB.Cursor = System.Windows.Forms.Cursors.Hand;
             this.ParkYeriCMB.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.ParkYeriCMB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.ParkYeriCMB.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.ParkYeriCMB.FormattingEnabled = true;
             this.ParkYeriCMB.Location = new System.Drawing.Point(29, 455);
@@ -142,7 +144,9 @@
             // 
             this.AracTipiKayıtCMB.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left)));
+            this.AracTipiKayıtCMB.Cursor = System.Windows.Forms.Cursors.Hand;
             this.AracTipiKayıtCMB.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.AracTipiKayıtCMB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.AracTipiKayıtCMB.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.AracTipiKayıtCMB.FormattingEnabled = true;
             this.AracTipiKayıtCMB.Location = new System.Drawing.Point(29, 338);
@@ -155,6 +159,7 @@
             // 
             this.KalısSüreTB.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left)));
+            this.KalısSüreTB.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.KalısSüreTB.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.KalısSüreTB.Location = new System.Drawing.Point(29, 224);
             this.KalısSüreTB.Name = "KalısSüreTB";
@@ -165,6 +170,7 @@
             // 
             this.PlakaTB.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left)));
+            this.PlakaTB.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.PlakaTB.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.PlakaTB.Location = new System.Drawing.Point(29, 112);
             this.PlakaTB.Name = "PlakaTB";
@@ -258,6 +264,7 @@
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.KabloKiralamaCB.AutoSize = true;
+            this.KabloKiralamaCB.Cursor = System.Windows.Forms.Cursors.Hand;
             this.KabloKiralamaCB.Font = new System.Drawing.Font("Segoe UI", 13F);
             this.KabloKiralamaCB.Location = new System.Drawing.Point(29, 431);
             this.KabloKiralamaCB.Name = "KabloKiralamaCB";
@@ -284,6 +291,7 @@
             this.AracKayıtBtn.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.AracKayıtBtn.BackColor = System.Drawing.Color.CornflowerBlue;
+            this.AracKayıtBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.AracKayıtBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.AracKayıtBtn.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.AracKayıtBtn.Location = new System.Drawing.Point(29, 584);
@@ -300,6 +308,7 @@
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.ValeCB.AutoSize = true;
+            this.ValeCB.Cursor = System.Windows.Forms.Cursors.Hand;
             this.ValeCB.Font = new System.Drawing.Font("Segoe UI", 13F);
             this.ValeCB.Location = new System.Drawing.Point(29, 375);
             this.ValeCB.Name = "ValeCB";
@@ -314,6 +323,7 @@
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.İcDısYıkamaCB.AutoSize = true;
+            this.İcDısYıkamaCB.Cursor = System.Windows.Forms.Cursors.Hand;
             this.İcDısYıkamaCB.Font = new System.Drawing.Font("Segoe UI", 13F);
             this.İcDısYıkamaCB.Location = new System.Drawing.Point(29, 322);
             this.İcDısYıkamaCB.Name = "İcDısYıkamaCB";
@@ -327,6 +337,8 @@
             this.MevcutSarjTB.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
+            this.MevcutSarjTB.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.MevcutSarjTB.Cursor = System.Windows.Forms.Cursors.IBeam;
             this.MevcutSarjTB.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.MevcutSarjTB.Location = new System.Drawing.Point(196, 77);
             this.MevcutSarjTB.Name = "MevcutSarjTB";
@@ -367,6 +379,7 @@
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.DCSarjRb.AutoSize = true;
+            this.DCSarjRb.Cursor = System.Windows.Forms.Cursors.Hand;
             this.DCSarjRb.Font = new System.Drawing.Font("Segoe UI", 13F);
             this.DCSarjRb.Location = new System.Drawing.Point(17, 123);
             this.DCSarjRb.Name = "DCSarjRb";
@@ -381,6 +394,7 @@
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.ACSarjRB.AutoSize = true;
+            this.ACSarjRB.Cursor = System.Windows.Forms.Cursors.Hand;
             this.ACSarjRB.Font = new System.Drawing.Font("Segoe UI", 13F);
             this.ACSarjRB.Location = new System.Drawing.Point(17, 84);
             this.ACSarjRB.Name = "ACSarjRB";
@@ -395,6 +409,7 @@
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.SarjİstenmiyorRB.AutoSize = true;
+            this.SarjİstenmiyorRB.Cursor = System.Windows.Forms.Cursors.Hand;
             this.SarjİstenmiyorRB.Font = new System.Drawing.Font("Segoe UI", 13F);
             this.SarjİstenmiyorRB.Location = new System.Drawing.Point(17, 45);
             this.SarjİstenmiyorRB.Name = "SarjİstenmiyorRB";
@@ -407,7 +422,7 @@
             // 
             this.SoketDurumuGrb.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.SoketDurumuGrb.BackColor = System.Drawing.SystemColors.ControlLight;
+            this.SoketDurumuGrb.BackColor = System.Drawing.Color.Transparent;
             this.SoketDurumuGrb.Controls.Add(this.AC1Pnl);
             this.SoketDurumuGrb.Controls.Add(this.DC7Pnl);
             this.SoketDurumuGrb.Controls.Add(this.DC5Pnl);
@@ -780,6 +795,7 @@
             // 
             this.AracCıkısSayfaBtn.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.AracCıkısSayfaBtn.BackColor = System.Drawing.Color.CornflowerBlue;
+            this.AracCıkısSayfaBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.AracCıkısSayfaBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.AracCıkısSayfaBtn.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.AracCıkısSayfaBtn.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
@@ -795,6 +811,7 @@
             // 
             this.GirisDonusBtn.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.GirisDonusBtn.BackColor = System.Drawing.Color.Silver;
+            this.GirisDonusBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.GirisDonusBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.GirisDonusBtn.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.GirisDonusBtn.Location = new System.Drawing.Point(1100, 20);

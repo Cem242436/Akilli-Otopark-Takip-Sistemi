@@ -65,6 +65,7 @@
             // 
             this.AracGirisDonusBtn.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.AracGirisDonusBtn.BackColor = System.Drawing.Color.CornflowerBlue;
+            this.AracGirisDonusBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.AracGirisDonusBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.AracGirisDonusBtn.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.AracGirisDonusBtn.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
@@ -80,6 +81,7 @@
             // 
             this.GirisDonusBtn2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.GirisDonusBtn2.BackColor = System.Drawing.Color.Silver;
+            this.GirisDonusBtn2.Cursor = System.Windows.Forms.Cursors.Hand;
             this.GirisDonusBtn2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.GirisDonusBtn2.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.GirisDonusBtn2.Location = new System.Drawing.Point(1032, 20);
@@ -126,6 +128,7 @@
             this.KayitSilBtn.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.KayitSilBtn.BackColor = System.Drawing.Color.IndianRed;
+            this.KayitSilBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.KayitSilBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.KayitSilBtn.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.KayitSilBtn.Location = new System.Drawing.Point(1168, 63);
@@ -141,6 +144,7 @@
             this.SoketBosaltBtn.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.SoketBosaltBtn.BackColor = System.Drawing.Color.MediumSeaGreen;
+            this.SoketBosaltBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.SoketBosaltBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SoketBosaltBtn.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.SoketBosaltBtn.Location = new System.Drawing.Point(826, 64);
@@ -155,6 +159,7 @@
             // 
             this.CikisNotuTB.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
+            this.CikisNotuTB.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.CikisNotuTB.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.CikisNotuTB.Location = new System.Drawing.Point(239, 143);
             this.CikisNotuTB.Name = "CikisNotuTB";
@@ -166,7 +171,10 @@
             this.SoketSecCMB.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
+            this.SoketSecCMB.Cursor = System.Windows.Forms.Cursors.Hand;
             this.SoketSecCMB.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.SoketSecCMB.DropDownWidth = 32;
+            this.SoketSecCMB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SoketSecCMB.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.SoketSecCMB.FormattingEnabled = true;
             this.SoketSecCMB.Location = new System.Drawing.Point(239, 64);
@@ -207,7 +215,9 @@
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.TumKayıtlarDGW.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.TumKayıtlarDGW.BackgroundColor = System.Drawing.SystemColors.ScrollBar;
             this.TumKayıtlarDGW.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.TumKayıtlarDGW.Cursor = System.Windows.Forms.Cursors.Hand;
             this.TumKayıtlarDGW.Location = new System.Drawing.Point(19, 44);
             this.TumKayıtlarDGW.Name = "TumKayıtlarDGW";
             this.TumKayıtlarDGW.ReadOnly = true;

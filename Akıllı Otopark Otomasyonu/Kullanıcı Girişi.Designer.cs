@@ -80,6 +80,7 @@
             | System.Windows.Forms.AnchorStyles.Left)));
             this.SifreUntmLLB.AutoSize = true;
             this.SifreUntmLLB.BackColor = System.Drawing.Color.Transparent;
+            this.SifreUntmLLB.Cursor = System.Windows.Forms.Cursors.Hand;
             this.SifreUntmLLB.DisabledLinkColor = System.Drawing.Color.Transparent;
             this.SifreUntmLLB.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.SifreUntmLLB.LinkColor = System.Drawing.Color.Black;
@@ -94,6 +95,7 @@
             // GirisYapBtn
             // 
             this.GirisYapBtn.BackColor = System.Drawing.Color.MediumSeaGreen;
+            this.GirisYapBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.GirisYapBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.GirisYapBtn.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.GirisYapBtn.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
@@ -110,6 +112,7 @@
             this.SifreGösterCB.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left)));
             this.SifreGösterCB.AutoSize = true;
+            this.SifreGösterCB.Cursor = System.Windows.Forms.Cursors.Hand;
             this.SifreGösterCB.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.SifreGösterCB.Location = new System.Drawing.Point(34, 322);
             this.SifreGösterCB.Name = "SifreGösterCB";
@@ -123,6 +126,7 @@
             // 
             this.SifreTB.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left)));
+            this.SifreTB.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.SifreTB.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.SifreTB.Location = new System.Drawing.Point(33, 252);
             this.SifreTB.Name = "SifreTB";
@@ -134,6 +138,7 @@
             // 
             this.KullaniciAdiTB.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left)));
+            this.KullaniciAdiTB.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.KullaniciAdiTB.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.KullaniciAdiTB.Location = new System.Drawing.Point(33, 123);
             this.KullaniciAdiTB.Name = "KullaniciAdiTB";
@@ -190,6 +195,7 @@
             this.TarifeGuncelleBtn.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.TarifeGuncelleBtn.BackColor = System.Drawing.Color.CornflowerBlue;
+            this.TarifeGuncelleBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.TarifeGuncelleBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.TarifeGuncelleBtn.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.TarifeGuncelleBtn.Location = new System.Drawing.Point(20, 305);
@@ -208,7 +214,9 @@
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.TipTarifeDGW.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.TipTarifeDGW.BackgroundColor = System.Drawing.SystemColors.ScrollBar;
             this.TipTarifeDGW.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.TipTarifeDGW.Cursor = System.Windows.Forms.Cursors.Hand;
             this.TipTarifeDGW.Location = new System.Drawing.Point(20, 389);
             this.TipTarifeDGW.Name = "TipTarifeDGW";
             this.TipTarifeDGW.ReadOnly = true;
@@ -221,7 +229,9 @@
             // 
             this.AracTipiCMB.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
+            this.AracTipiCMB.Cursor = System.Windows.Forms.Cursors.Hand;
             this.AracTipiCMB.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.AracTipiCMB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.AracTipiCMB.FormattingEnabled = true;
             this.AracTipiCMB.Location = new System.Drawing.Point(157, 74);
             this.AracTipiCMB.Name = "AracTipiCMB";
@@ -232,6 +242,7 @@
             // 
             this.SarjUcretiTB.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left)));
+            this.SarjUcretiTB.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.SarjUcretiTB.Location = new System.Drawing.Point(529, 234);
             this.SarjUcretiTB.Name = "SarjUcretiTB";
             this.SarjUcretiTB.Size = new System.Drawing.Size(464, 45);
@@ -241,6 +252,7 @@
             // 
             this.ParkUcretiTB.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left)));
+            this.ParkUcretiTB.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.ParkUcretiTB.Location = new System.Drawing.Point(27, 234);
             this.ParkUcretiTB.Name = "ParkUcretiTB";
             this.ParkUcretiTB.Size = new System.Drawing.Size(464, 45);
